@@ -1,5 +1,6 @@
-# Healing a Broken Network
-### Enterprise Hospital Infrastructure Redesign for Harshborough Medical Center
+# Hospital Network Modernization - Harshborough Medical Center (Simulation Case Study)
+### Academic lab redesign simulation (BINUS Master's) covering a 10-floor, 278-device topology migrated from a flat single-router setup to VLAN segmentation, OSPF, STP failover, and Cisco CME VoIP in Cisco Packet Tracer.
+### Repository scope: simulation topologies, addressing/routing notes, and lab validation artifacts, not a live production deployment.
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![OSPF](https://img.shields.io/badge/Routing-OSPF-green?style=for-the-badge)
